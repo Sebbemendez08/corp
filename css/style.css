@@ -1,11 +1,28 @@
-.box {
+.size-c {
     border: 3px solid #000;
-    min-height: 120px;
+    min-height: 200px;
   }
+
+.box {
+  border: 3px solid #000;
+  min-height: 400px;
+}
   
   .tall {
     min-height: 300px;
   }
+
+ .IMG1{
+  background-image: url(../img/Undercover_ss03_runwayLook_1.jpg);
+  background-position: center 10%;
+  filter: grayscale(100%);
+ } 
+
+ .IMG2{
+  background-image: url(../img/numbernine_ss01_runwaylook_3.webp);
+  background-position: center 10%;
+  filter: grayscale(100%);
+ } 
 
   
   @media (min-width: 768px) {
